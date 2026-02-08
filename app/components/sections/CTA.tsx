@@ -7,10 +7,10 @@ export function CTA() {
       <Container>
         <div className="ac-card p-8 md:p-12">
           <h3 className="text-2xl font-semibold tracking-tight md:text-3xl text-foreground">
-            Savollaringiz bormi?
+            Akademik hamkorlik
           </h3>
           <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
-            Platforma bo&apos;yicha takliflar yoki muammolar bo&apos;lsa, biz bilan bog&apos;laning.
+            Ma&apos;ruza materiallari, tadqiqot ishlari yoki platforma bo&apos;yicha savollaringiz bo&apos;lsa, bizga yozing.
           </p>
           <div className="mt-6">
             <Link

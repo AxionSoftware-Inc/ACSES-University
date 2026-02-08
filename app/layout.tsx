@@ -13,8 +13,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "ACSES",
-  description: "Software • Academy • Lab",
+  title: "ACSES University",
+  description: "Aniq fanlar bo'yicha oliy ta'lim platformasi — Matematika, Fizika va Zamonaviy Texnologiyalar.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -12,21 +12,21 @@ export function Footer() {
           {/* Brand column */}
           <div className="md:col-span-5">
             <div className="flex items-center gap-3">
-              <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-foreground text-background shadow-sm">
-                <span className="text-sm font-semibold">A</span>
+              <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-primary text-primary-foreground shadow-lg">
+                <span className="text-xl font-bold tracking-tighter">A</span>
               </div>
               <div className="leading-tight">
-                <div className="text-base font-semibold tracking-tight text-foreground">
-                  ACSES
+                <div className="text-xl font-bold tracking-tighter text-foreground">
+                  ACSES <span className="text-primary">University</span>
                 </div>
-                <div className="text-xs text-muted-foreground">
-                  Educational Platform
+                <div className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest mt-0.5">
+                  Aniq fanlar universiteti
                 </div>
               </div>
             </div>
 
             <p className="mt-4 max-w-md text-sm leading-relaxed text-muted-foreground">
-              Maktab o&apos;quvchilari uchun matematika va fizika fanlaridan onlayn darslar va resurslar platformasi.
+              Oliy o&apos;quv yurtlari talabalari uchun matematika, fizika va fundamental fanlardan onlayn akademik resurslar platformasi.
             </p>
 
             {/* Contact chips */}
@@ -40,7 +40,7 @@ export function Footer() {
                 Telegram
               </a>
               <a
-                href="mailto:scholar@acses.uz"
+                href="mailto:univ@acses.uz"
                 className="ac-chip"
               >
                 Email
@@ -67,17 +67,17 @@ export function Footer() {
               </div>
               <ul className="mt-4 space-y-2">
                 <li>
-                  <Link href="#classes" className="text-sm text-muted-foreground hover:text-foreground">
-                    Sinflar
+                  <Link href="/classes" className="text-sm text-muted-foreground hover:text-foreground">
+                    Kurslar
                   </Link>
                 </li>
                 <li>
-                  <Link href="#about" className="text-sm text-muted-foreground hover:text-foreground">
+                  <Link href="/about" className="text-sm text-muted-foreground hover:text-foreground">
                     Biz haqimizda
                   </Link>
                 </li>
                 <li>
-                  <Link href="#contact" className="text-sm text-muted-foreground hover:text-foreground">
+                  <Link href="/contact" className="text-sm text-muted-foreground hover:text-foreground">
                     Aloqa
                   </Link>
                 </li>
@@ -86,8 +86,8 @@ export function Footer() {
               {/* Mini CTA */}
               <div className="mt-6">
                 <Link
-                  href="#classes"
-                  className="ac-btn bg-foreground text-background hover:opacity-90 dark:bg-foreground dark:text-background"
+                  href="/classes"
+                  className="ac-btn bg-primary text-primary-foreground hover:opacity-90 shadow-md"
                 >
                   O&apos;qishni boshlash
                 </Link>
@@ -100,18 +100,18 @@ export function Footer() {
               </div>
               <ul className="mt-4 space-y-2">
                 <li>
-                  <Link href="#classes" className="text-sm text-muted-foreground hover:text-foreground">
-                    Video Darslar
+                  <Link href="/classes" className="text-sm text-muted-foreground hover:text-foreground">
+                    Ma&apos;ruzalar
                   </Link>
                 </li>
                 <li>
-                  <Link href="#classes" className="text-sm text-muted-foreground hover:text-foreground">
-                    Fizika
+                  <Link href="/classes" className="text-sm text-muted-foreground hover:text-foreground">
+                    Nazariy Fizika
                   </Link>
                 </li>
                 <li>
-                  <Link href="#classes" className="text-sm text-muted-foreground hover:text-foreground">
-                    Matematika
+                  <Link href="/classes" className="text-sm text-muted-foreground hover:text-foreground">
+                    Oliy Matematika
                   </Link>
                 </li>
               </ul>

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { ThemeToggle } from "../ui/ThemeToggle";
 import { Container } from "./Container";
 import { Menu, X } from "lucide-react";
@@ -11,9 +11,9 @@ type NavItem = { href: string; label: string; badge?: string; external?: boolean
 
 const NAV: NavItem[] = [
   { href: "/", label: "Bosh Sahifa" },
-  { href: "#classes", label: "Sinflar" },
-  { href: "#about", label: "Biz haqimizda" },
-  { href: "#contact", label: "Aloqa" },
+  { href: "/classes", label: "Kurslar" },
+  { href: "/about", label: "Biz haqimizda" },
+  { href: "/contact", label: "Aloqa" },
 ];
 
 function isActive(pathname: string, href: string) {
@@ -42,12 +42,16 @@ export function Navbar() {
               className="group flex items-center gap-2.5 outline-none"
               onClick={() => setOpen(false)}
             >
-              <div className="relative flex h-9 w-9 items-center justify-center rounded-xl bg-foreground text-background shadow-md transition group-hover:scale-95 group-active:scale-90">
-                <span className="font-bold tracking-tighter">A</span>
+              <div className="relative flex h-10 w-10 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-lg transition group-hover:scale-95 group-active:scale-90 ring-4 ring-primary/10">
+                <span className="text-xl font-bold tracking-tighter">A</span>
               </div>
               <div className="flex flex-col">
-                <span className="text-sm font-bold tracking-tight text-foreground">ACSES</span>
-                <span className="text-[10px] font-medium text-muted-foreground">Scholar</span>
+                <span className="text-xl font-bold tracking-tighter text-foreground leading-none">
+                  ACSES <span className="text-primary">University</span>
+                </span>
+                <span className="text-[9px] font-bold text-muted-foreground tracking-widest uppercase mt-0.5">
+                  Aniq fanlar universiteti
+                </span>
               </div>
             </Link>
 
@@ -64,23 +68,15 @@ export function Navbar() {
                     {...props}
                     className={`
                       ${active
-                        ? "bg-foreground/5 text-foreground font-semibold"
-                        : "text-muted-foreground hover:bg-foreground/5 hover:text-foreground"
+                        ? "text-primary font-bold"
+                        : "text-muted-foreground hover:text-foreground"
                       }
-                      relative flex items-center gap-2 rounded-full px-4 py-2 text-sm transition-all duration-200 outline-none focus-visible:ring-2 focus-visible:ring-ring
+                      relative flex items-center gap-2 rounded-full px-4 py-2 text-sm transition-all duration-200 outline-none
                     `}
                   >
                     <span>{item.label}</span>
-                    {item.badge && (
-                      <span className={`
-                        flex items-center rounded-full px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider
-                        ${active
-                          ? "bg-foreground text-background"
-                          : "bg-muted text-muted-foreground border border-border/20"
-                        }
-                      `}>
-                        {item.badge}
-                      </span>
+                    {active && (
+                      <span className="absolute -bottom-1 left-1/2 h-1 w-1 -translate-x-1/2 rounded-full bg-primary" />
                     )}
                   </Link>
                 );
@@ -88,16 +84,16 @@ export function Navbar() {
             </nav>
 
             {/* --- Actions --- */}
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-3">
               <ThemeToggle />
 
               <div className="hidden h-6 w-px bg-border/40 md:block" />
 
               <Link
                 href="/contact"
-                className="hidden md:inline-flex ac-btn bg-foreground text-background shadow-md hover:opacity-90 active:scale-95"
+                className="hidden md:inline-flex ac-btn bg-primary text-primary-foreground shadow-[0_8px_30px_rgb(var(--primary-rgb),0.12)] hover:shadow-[0_8px_30px_rgb(var(--primary-rgb),0.24)] hover:scale-[1.02] active:scale-95 transition-all"
               >
-                Start Project
+                Qabul 2026/27
               </Link>
 
               {/* Mobile Trigger */}
@@ -148,9 +144,9 @@ export function Navbar() {
             <Link
               href="/contact"
               onClick={() => setOpen(false)}
-              className="mt-2 flex w-full items-center justify-center rounded-2xl bg-foreground py-4 text-sm font-bold text-background shadow-md active:scale-95 transition-transform"
+              className="mt-2 flex w-full items-center justify-center rounded-2xl bg-primary py-4 text-sm font-bold text-primary-foreground shadow-lg active:scale-95 transition-transform"
             >
-              Start Project →
+              Qabulga ariza topshirish →
             </Link>
           </div>
         </Container>

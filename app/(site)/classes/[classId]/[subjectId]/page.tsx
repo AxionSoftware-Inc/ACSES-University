@@ -1,5 +1,5 @@
 import { Container } from "@/app/components/layout/Container";
-import scholarData from "@/app/content/scholar.json";
+import scholarData from "@/app/content/university.json";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
@@ -47,7 +47,7 @@ export default async function SubjectPage(props: { params: Promise<{ classId: st
                             </div>
                             <h1 className="text-4xl font-bold tracking-tight">{subjectData.title}</h1>
                             <p className="mt-2 text-muted-foreground max-w-2xl">
-                                Ushbu fan bo&apos;yicha barcha video darslar va materiallar.
+                                Ushbu fan bo&apos;yicha barcha akademik ma&apos;ruzalar va o&apos;quv materiallari.
                             </p>
                         </div>
                     </div>

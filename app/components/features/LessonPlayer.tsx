@@ -34,7 +34,7 @@ export function LessonPlayer({ lessons }: LessonPlayerProps) {
     if (lessons.length === 0) {
         return (
             <div className="text-muted-foreground py-10">
-                Hozircha darslar yuklanmagan.
+                Hozircha ma&apos;ruzalar yuklanmagan.
             </div>
         );
     }
@@ -58,7 +58,7 @@ export function LessonPlayer({ lessons }: LessonPlayerProps) {
                         </div>
                         <div className="p-8 bg-card">
                             <div className="flex items-center gap-3 mb-4">
-                                <span className="ac-badge bg-primary/10 text-primary border-primary/20">Video Dars</span>
+                                <span className="ac-badge bg-primary/10 text-primary border-primary/20">Akademik Ma&apos;ruza</span>
                                 {activeLesson.duration && (
                                     <span className="text-xs text-muted-foreground font-medium">{activeLesson.duration}</span>
                                 )}
@@ -77,7 +77,7 @@ export function LessonPlayer({ lessons }: LessonPlayerProps) {
             {/* Playlist Section */}
             <div className="flex flex-col gap-4 lg:h-[calc(100vh-200px)]">
                 <div className="flex items-center justify-between px-1">
-                    <h3 className="text-xl font-bold">Darslar ro&apos;yxati</h3>
+                    <h3 className="text-xl font-bold">Ma&apos;ruzalar ro&apos;yxati</h3>
                     <span className="text-xs font-medium text-muted-foreground bg-muted px-2 py-1 rounded-md">
                         {lessons.length} ta mavzu
                     </span>

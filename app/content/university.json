@@ -1,0 +1,133 @@
+{
+    "classes": [
+        {
+            "id": "1-kurs",
+            "title": "1-kurs",
+            "subjects": [
+                {
+                    "id": "mate-analiz-1",
+                    "title": "Matematik tahlil I",
+                    "color": "blue",
+                    "lessons": [
+                        {
+                            "id": "ma-1-1",
+                            "title": "1-ma'ruza. To'plamlar nazariyasi va mantiq",
+                            "youtubeId": "WXBHCQYxwr0",
+                            "description": "To'plamlar ustida amallar, mantiqiy amallar va tushunchalar.",
+                            "duration": "45:20"
+                        },
+                        {
+                            "id": "ma-1-2",
+                            "title": "2-ma'ruza. Funksiya limiti va uzluksizligi",
+                            "youtubeId": "WXBHCQYxwr0",
+                            "description": "Limatning ta'rifi, Koshi va Geyne bo'yicha limitlar.",
+                            "duration": "42:45"
+                        }
+                    ]
+                },
+                {
+                    "id": "algebra-1",
+                    "title": "Chiziqli algebra",
+                    "color": "indigo",
+                    "lessons": [
+                        {
+                            "id": "la-1-1",
+                            "title": "1-ma'ruza. Matritsalar va determinantlar",
+                            "youtubeId": "WXBHCQYxwr0",
+                            "description": "Matritsalar ustida amallar, determinant xossalari.",
+                            "duration": "40:15"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "2-kurs",
+            "title": "2-kurs",
+            "subjects": [
+                {
+                    "id": "fizika-nazariy",
+                    "title": "Nazariy mexanika",
+                    "color": "orange",
+                    "lessons": [
+                        {
+                            "id": "nm-2-1",
+                            "title": "1-ma'ruza. Lagranj mexanikasi",
+                            "youtubeId": "X1DRg4W7PIk",
+                            "description": "Umumlashgan koordinatalar, Lagranj funksiyasi.",
+                            "duration": "50:15"
+                        }
+                    ]
+                },
+                {
+                    "id": "differensial-tenglamalar",
+                    "title": "Differensial tenglamalar",
+                    "color": "red",
+                    "lessons": [
+                        {
+                            "id": "dt-2-1",
+                            "title": "1-ma'ruza. Birinchi tartibli differensial tenglamalar",
+                            "youtubeId": "WXBHCQYxwr0",
+                            "description": "O'zgaruvchilari ajraladigan tenglamalar yechish usullari.",
+                            "duration": "48:30"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "3-kurs",
+            "title": "3-kurs",
+            "subjects": [
+                {
+                    "id": "kvant-fizikasi",
+                    "title": "Kvant fizikasi",
+                    "color": "purple",
+                    "lessons": [
+                        {
+                            "id": "kf-3-1",
+                            "title": "1-ma'ruza. Shredinger tenglamasi",
+                            "youtubeId": "X1DRg4W7PIk",
+                            "description": "To'lqin funksiya va ehtimollik zichligi.",
+                            "duration": "55:10"
+                        }
+                    ]
+                },
+                {
+                    "id": "elektrodinamika",
+                    "title": "Elektrodinamika",
+                    "color": "yellow",
+                    "lessons": [
+                        {
+                            "id": "ed-3-1",
+                            "title": "1-ma'ruza. Maksvell tenglamalari",
+                            "youtubeId": "X1DRg4W7PIk",
+                            "description": "Vakuumdagi Maksvell tenglamalari tizimi.",
+                            "duration": "52:40"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "4-kurs",
+            "title": "4-kurs",
+            "subjects": [
+                {
+                    "id": "statistik-fizika",
+                    "title": "Statistik fizika",
+                    "color": "green",
+                    "lessons": [
+                        {
+                            "id": "sf-4-1",
+                            "title": "1-ma'ruza. Gibbs taqsimoti",
+                            "youtubeId": "X1DRg4W7PIk",
+                            "description": "Kanonik va mikrokanonik ansambllar.",
+                            "duration": "58:20"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

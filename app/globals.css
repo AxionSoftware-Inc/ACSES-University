@@ -229,6 +229,29 @@
     @apply text-lg text-muted-foreground leading-relaxed;
   }
 }  
+
+/* Smooth transitions */
+* {
+  @apply transition-colors duration-200;
+}
+
+/* Gradient text */
+.gradient-text {
+  @apply bg-gradient-to-r from-primary via-purple-600 to-blue-600 bg-clip-text text-transparent;
+}
+
+/* Custom button */
+.ac-btn {
+  @apply inline-flex items-center justify-center rounded-2xl px-5 py-2.5 text-sm font-bold transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50;
+}
+
+/* Card hover effects */
+.hover-card {
+  @apply transition-all duration-300 hover:scale-[1.02] hover:shadow-xl;
+}
+
+
+
 .custom-scrollbar::-webkit-scrollbar { width: 6px; }  
 .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }  
 .custom-scrollbar::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.1); border-radius: 10px; } 

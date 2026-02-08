@@ -1,5 +1,5 @@
 import { Container } from "@/app/components/layout/Container";
-import scholarData from "@/app/content/scholar.json";
+import scholarData from "@/app/content/university.json";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -40,7 +40,7 @@ export default async function ClassPage(props: { params: Promise<{ classId: stri
                             >
                                 <div>
                                     <div className={`w-12 h-12 rounded-2xl mb-6 flex items-center justify-center text-white shadow-lg ${subject.id.includes('matematika') ? 'bg-blue-600' :
-                                            subject.id.includes('fizika') ? 'bg-orange-600' : 'bg-primary'
+                                        subject.id.includes('fizika') ? 'bg-orange-600' : 'bg-primary'
                                         }`}>
                                         <span className="text-xl font-bold">{subject.title[0]}</span>
                                     </div>
@@ -49,12 +49,12 @@ export default async function ClassPage(props: { params: Promise<{ classId: stri
                                     </h3>
                                     <div className="mt-4 flex items-center gap-2">
                                         <span className="ac-badge bg-primary/10 text-primary border-primary/20">
-                                            {subject.lessons.length} ta dars
+                                            {subject.lessons.length} ta ma&apos;ruza
                                         </span>
-                                        <span className="text-xs text-muted-foreground">Video kurs</span>
+                                        <span className="text-xs text-muted-foreground">Akademik kurs</span>
                                     </div>
                                     <p className="mt-4 text-sm text-muted-foreground leading-relaxed">
-                                        {classData.title} uchun {subject.title.toLowerCase()} fanidan barcha video darslar to&apos;plami.
+                                        {classData.title} uchun {subject.title.toLowerCase()} fanidan barcha ma&apos;ruzalar to&apos;plami.
                                     </p>
                                 </div>
                                 <div className="mt-8 flex items-center gap-2 text-sm font-bold text-primary group-hover:translate-x-1 transition-transform">
